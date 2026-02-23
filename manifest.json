@@ -1,0 +1,24 @@
+{
+    "manifest_version": 3,
+    "name": "Quick Dark Mode",
+    "version": "1.2",
+    "description": "Forces dark mode on all websites. Automatically skips sites already in dark mode. Works on Brave, Opera, and Firefox.",
+    "content_scripts": [
+        {
+            "matches": [
+                "<all_urls>"
+            ],
+            "js": [
+                "content.js"
+            ],
+            "run_at": "document_end",
+            "all_frames": true
+        }
+    ],
+    "browser_specific_settings": {
+        "gecko": {
+            "id": "quick-dark-mode@extension",
+            "strict_min_version": "109.0"
+        }
+    }
+}

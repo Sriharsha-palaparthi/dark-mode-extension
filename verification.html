@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dark Mode Verification</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            padding: 2rem;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            border: 1px solid #ccc;
+            padding: 1rem;
+        }
+
+        .image-box {
+            margin: 1rem 0;
+            text-align: center;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            border: 1px solid #eee;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>Dark Mode Verification Page</h1>
+        <p>This page is used to verify that the <strong>Quick Dark Mode</strong> extension is working correctly.</p>
+
+        <h2>Text Verification</h2>
+        <p>If the extension is working, this background should be dark (nearly black) and this text should be light
+            (nearly white).</p>
+
+        <h2>Media Verification</h2>
+        <p>Images should <strong>not</strong> be inverted. They should look normal.</p>
+        <div class="image-box">
+            <img src="https://picsum.photos/seed/picsum/400/300" alt="Sample Image">
+            <p><small>This image should have its original colors.</small></p>
+        </div>
+
+        <h2>Interactive Elements</h2>
+        <button onclick="alert('Button clicked!')">Click Me</button>
+        <input type="text" placeholder="Type something...">
+    </div>
+</body>
+
+</html>
